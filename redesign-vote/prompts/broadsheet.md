@@ -2,7 +2,7 @@
 
 Бриф, который получил субагент этой концепции (поверх [общего каркаса](README.md)).
 
-**Результат:** [главная](https://redesign-vote-production.up.railway.app/broadsheet/index.html) · [статья](https://redesign-vote-production.up.railway.app/broadsheet/post.html)
+**Результат:** [главная](https://redesign.vibecoding.phd/broadsheet/index.html) · [статья](https://redesign.vibecoding.phd/broadsheet/post.html)
 
 ## Бриф
 

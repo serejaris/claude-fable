@@ -33,7 +33,7 @@ const st = newGame(42); /* … сценарий … */"
 - Смотреть: console errors (обязательно 0), интенты героев осмысленны, vfx события приходят, win/lose модалки.
 - Свежий старт: `__actions.newGame()`. НЕ `localStorage.clear()+reload` — visibilitychange может пересохранить старый стейт.
 
-**4. Prod** (после деплоя): https://majesty-clone-production.up.railway.app — `/health`, загрузка без console errors, network без 404 (404 сразу после `railway up` — подожди и перепроверь).
+**4. Prod** (после деплоя): https://majesty.vibecoding.phd — `/health`, загрузка без console errors, network без 404 (404 сразу после `railway up` — подожди и перепроверь).
 
 ## Что считается доказательством
 Конкретные значения из живого стейта («revived hero hp 49/98, home id валиден»), скриншот с видимым эффектом, строка determinism: OK. «Код выглядит правильно» доказательством не является.
