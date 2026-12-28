@@ -3,7 +3,7 @@
 Раунд 2 (миксы и доработки по итогам голосования комьюнити). Субагент — Claude Code на Opus 4.8.
 Каркас тот же, что в [README](README.md), но исходники — концепции раунда 1 из `public/`.
 
-**Результат:** [главная](https://redesign-vote-production.up.railway.app/zine-swiss-calm/index.html) · [статья](https://redesign-vote-production.up.railway.app/zine-swiss-calm/post.html)
+**Результат:** [главная](https://redesign.vibecoding.phd/zine-swiss-calm/index.html) · [статья](https://redesign.vibecoding.phd/zine-swiss-calm/post.html)
 
 ## Бриф
 
